@@ -1,7 +1,5 @@
 # Generative Art 101
 
-> Manually curated collection of Generative Art resources, tools and shiny things.
-
 ## Contents
 
 - [Tools](#tools)
