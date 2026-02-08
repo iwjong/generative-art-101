@@ -1,7 +1,5 @@
 # Generative Art 101
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-
 > Manually curated collection of Generative Art resources, tools and shiny things.
 
 ## Contents
